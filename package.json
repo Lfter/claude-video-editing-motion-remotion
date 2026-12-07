@@ -1,0 +1,29 @@
+{
+  "name": "claude-video-editing-motion-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editable Remotion reconstruction of a hand-drawn video editing animation",
+  "scripts": {
+    "audio": "node scripts/generate-audio.mjs",
+    "prestart": "node scripts/generate-audio.mjs",
+    "prerender": "node scripts/generate-audio.mjs",
+    "prestill": "node scripts/generate-audio.mjs",
+    "prerender:mute": "node scripts/generate-audio.mjs",
+    "start": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts ClaudeEditing out/claude-editing.mp4",
+    "still": "remotion still src/index.ts ClaudeEditing out/preview.png --frame=600",
+    "render:mute": "remotion render src/index.ts ClaudeEditing out/claude-editing-muted.mp4 --props=props/muted.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

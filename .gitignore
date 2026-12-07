@@ -1,0 +1,12 @@
+node_modules/
+out/
+.remotion/
+*.log
+.env
+.env.*
+!.env.example
+reference/
+*token*
+*credential*
+public/soundtrack.wav
+public/reference-audio.m4a
